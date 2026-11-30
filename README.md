@@ -4,7 +4,7 @@ Backend developer, mostly Python. I write Telegram bots, payment integrations an
 
 Most of my work is in private client repos. The public ones here are pieces cut out of real projects with the client-specific parts removed, so each repo is a single piece, not a whole product.
 
-Open to freelance work. Telegram [@krs_nik](https://t.me/krs_nik), email [rampadian@gmail.com](mailto:rampadian@gmail.com).
+Open to freelance work. Telegram [@ckzwww](https://t.me/ckzwww), email [rampadian@gmail.com](mailto:rampadian@gmail.com).
 
 ## Stack
 
